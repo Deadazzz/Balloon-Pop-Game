@@ -1,0 +1,14 @@
+Lamin,0
+Lamin,12
+Lamin,14
+Lamin,100
+Lamin,29
+Lamin,20
+Lamin,200
+Lamin,9283
+Lamin,0
+Lamin,200
+Lamin,300
+Someone,2000
+Someone,3000
+Someone,54
